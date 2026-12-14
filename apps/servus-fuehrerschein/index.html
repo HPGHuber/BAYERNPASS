@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#082b54">
+  <meta name="description" content="SERVUS.APP – Führerschein in Bayern einfach finden, Antrag vorbereiten und zuständige Fahrerlaubnisbehörde entdecken.">
+  <title>Bayerischer Führerschein | SERVUS.APP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#start" aria-label="SERVUS.APP Startseite"><span class="brand-icon">✿</span><span><b>SERVUS.APP</b><small>Bayern. Digital. Für Dich.</small></span></a>
+  <nav aria-label="Hauptnavigation"><a href="#start" class="active">Start</a><a href="#antrag">Antrag vorbereiten</a><a href="#ablauf">So geht's</a><a href="#hilfe">Hilfe</a></nav>
+  <a class="account" href="#antrag">Mein Zugang <span>↗</span></a>
+</header>
+<main id="start">
+  <section class="hero">
+    <div class="hero-backdrop"></div>
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> MOBILITÄT IN BAYERN · NEU GEDACHT</div>
+      <h1>Dein Weg.<br><em>Dein Bayern.</em></h1>
+      <p class="lead">Führerschein-Anliegen einfach finden, Unterlagen vorbereiten und den richtigen Online-Antrag deiner zuständigen Behörde erreichen.</p>
+      <div class="hero-actions"><a class="button primary" href="#antrag">Antrag vorbereiten <span>→</span></a><a class="text-link" href="#ablauf">So funktioniert's <span>⌄</span></a></div>
+      <div class="hero-note"><span class="shield">✓</span><span><b>Einfach. Transparent. Datenschutzbewusst.</b><small>Du behältst die Kontrolle über deine Angaben.</small></span></div>
+    </div>
+    <div class="hero-art" aria-label="Illustration von Bayern und digitaler Mobilität">
+      <div class="sun"></div><div class="mountains"><i></i><b></b><span></span></div>
+      <div class="castle"><div class="tower t1"></div><div class="tower t2"></div><div class="tower t3"></div><div class="castle-body"><div class="windows"></div></div></div>
+      <div class="licence">
+        <div class="licence-top"><span class="eu-stars">✦ ✦ ✦</span><span>EU · BAYERN</span><b>BY</b></div>
+        <div class="licence-mid"><div class="portrait">✿</div><div><small>DESIGNKONZEPT</small><strong>BAYERISCHER<br>FÜHRERSCHEIN</strong><span>Mobilität in Europa</span></div></div>
+        <div class="licence-bottom"><span>AM · A · B · C · D</span><span class="seal">✧</span></div>
+        <div class="concept">VISUELLES KONZEPT · NICHT AMTLICH</div>
+      </div>
+      <div class="security-chip"><span>◇</span><b>PQS</b><small>SECURITY<br>VISION</small></div>
+      <div class="art-caption">Bayern in Europa · Ein digitaler Zugang</div>
+    </div>
+    <div class="hero-bottom"><span>✦</span> SERVUS, BAYERN <i></i> MOBILITÄT FÜR ALLE</div>
+  </section>
+
+  <section class="trust-row" aria-label="Vorteile">
+    <div><span class="trust-icon">◷</span><b>Weniger suchen</b><small>Der passende Einstieg an einem Ort</small></div>
+    <div><span class="trust-icon">⌑</span><b>Gut vorbereitet</b><small>Checkliste passend zu deinem Anliegen</small></div>
+    <div><span class="trust-icon">♧</span><b>Direkt zur Behörde</b><small>Weiterleitung zu offiziellen Verfahren</small></div>
+    <div><span class="trust-icon">◇</span><b>Datenschutz zuerst</b><small>Keine Übermittlung an SERVUS.APP</small></div>
+  </section>
+
+  <section class="section" id="antrag">
+    <div class="section-heading"><div><div class="eyebrow">DEIN NÄCHSTER SCHRITT</div><h2>Was möchtest du erledigen?</h2><p>Wähle dein Anliegen – SERVUS.APP zeigt dir den passenden Weg.</p></div><span class="step-badge">01 / 03</span></div>
+    <div class="wizard">
+      <div class="wizard-progress"><span class="progress-active"></span><span></span><span></span></div>
+      <div class="wizard-step active" data-step="1">
+        <h3>Worum geht es?</h3><p class="muted">Wähle die passende Art deines Antrags.</p>
+        <div class="choice-grid">
+          <label class="choice"><input type="radio" name="request" value="Ersterteilung" checked><span class="choice-icon">＋</span><b>Ersterteilung</b><small>Ich beantrage erstmals eine Fahrerlaubnis.</small></label>
+          <label class="choice"><input type="radio" name="request" value="Erweiterung"><span class="choice-icon">↗</span><b>Erweiterung</b><small>Ich möchte eine weitere Klasse erwerben.</small></label>
+          <label class="choice"><input type="radio" name="request" value="Umtausch"><span class="choice-icon">▣</span><b>Umtausch</b><small>Ich möchte meinen Führerschein umtauschen.</small></label>
+          <label class="choice"><input type="radio" name="request" value="Ersatz"><span class="choice-icon">⟳</span><b>Ersatz</b><small>Mein Führerschein ist verloren oder beschädigt.</small></label>
+          <label class="choice"><input type="radio" name="request" value="Neuerteilung"><span class="choice-icon">↻</span><b>Neuerteilung</b><small>Ich benötige eine Neuerteilung.</small></label>
+        </div>
+        <div class="wizard-actions"><span class="muted">Deine Auswahl bleibt zunächst auf diesem Gerät.</span><button class="button primary next" type="button">Weiter <span>→</span></button></div>
+      </div>
+      <div class="wizard-step" data-step="2" hidden>
+        <h3>Welche Klasse interessiert dich?</h3><p class="muted">Du kannst mehrere Klassen auswählen.</p>
+        <div class="class-grid">
+          <label><input type="checkbox" name="classes" value="AM"><b>AM</b><small>Moped</small></label><label><input type="checkbox" name="classes" value="A1"><b>A1</b><small>Leichtkraftrad</small></label><label><input type="checkbox" name="classes" value="A2"><b>A2</b><small>Motorrad</small></label><label><input type="checkbox" name="classes" value="A"><b>A</b><small>Motorrad</small></label><label><input type="checkbox" name="classes" value="B"><b>B</b><small>PKW</small></label><label><input type="checkbox" name="classes" value="BE"><b>BE</b><small>PKW + Anhänger</small></label><label><input type="checkbox" name="classes" value="C"><b>C</b><small>LKW</small></label><label><input type="checkbox" name="classes" value="D"><b>D</b><small>Bus</small></label><label><input type="checkbox" name="classes" value="L/T"><b>L / T</b><small>Land- & Forstwirtschaft</small></label>
+        </div>
+        <div class="wizard-actions"><button class="button secondary back" type="button">← Zurück</button><button class="button primary next" type="button">Weiter <span>→</span></button></div>
+      </div>
+      <div class="wizard-step" data-step="3" hidden>
+        <h3>Wo wohnst du in Bayern?</h3><p class="muted">Die zuständige Fahrerlaubnisbehörde richtet sich nach deinem Wohnsitz.</p>
+        <div class="location-fields"><label>Postleitzahl<input id="postal" inputmode="numeric" maxlength="5" placeholder="z. B. 82319"></label><label>Ort oder Landkreis<input id="town" placeholder="z. B. Starnberg"></label></div>
+        <div class="privacy-inline"><span>◇</span><p><b>Deine Angaben bleiben hier.</b><br>Dieses Konzeptformular sendet keine persönlichen Daten an SERVUS.APP oder eine Behörde.</p></div>
+        <div class="wizard-actions"><button class="button secondary back" type="button">← Zurück</button><button class="button primary" id="show-result" type="button">Meinen Weg anzeigen <span>→</span></button></div>
+      </div>
+      <div class="wizard-result" id="result" hidden aria-live="polite">
+        <div class="result-check">✓</div><div class="eyebrow">DEIN PERSÖNLICHER WEGWEISER</div><h3 id="result-title">Dein Antrag ist vorbereitet.</h3><p id="result-summary"></p>
+        <div class="checklist"><b>Das solltest du vorab prüfen:</b><ul><li>Welche Unterlagen deine zuständige Behörde verlangt</li><li>Ob ein biometrisches Passbild erforderlich ist</li><li>Ob Sehtest und Erste-Hilfe-Nachweis benötigt werden (je nach Anliegen und Klasse)</li><li>Gebühren und Termin- bzw. Identitätsanforderungen der Behörde</li></ul></div>
+        <div class="result-actions"><a class="button primary" href="https://www.bayernportal.de/dokumente/onlineservice/4444320268" target="_blank" rel="noopener">Offizielles BayernPortal öffnen ↗</a><button class="button secondary" id="restart" type="button">Neu starten</button></div>
+        <p class="small-note">SERVUS.APP bereitet den Weg vor. Der rechtswirksame Antrag wird – sofern online verfügbar – ausschließlich über das zuständige offizielle Behördenverfahren gestellt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how" id="ablauf">
+    <div class="eyebrow">IN DREI SCHRITTEN</div><h2>Einfach zum richtigen Verfahren.</h2>
+    <div class="how-grid"><article><span>01</span><h3>Anliegen auswählen</h3><p>Ersterteilung, Erweiterung, Umtausch oder Ersatz – du startest mit dem, was du brauchst.</p></article><article><span>02</span><h3>Wegweiser erhalten</h3><p>Du bekommst eine übersichtliche Checkliste und den Einstieg zum offiziellen Behördenportal.</p></article><article><span>03</span><h3>Offiziell beantragen</h3><p>Die zuständige Fahrerlaubnisbehörde prüft deinen Antrag und entscheidet über die Erteilung.</p></article></div>
+  </section>
+
+  <section class="eu-banner">
+    <div class="eu-mark">✦<small>EU</small></div><div><div class="eyebrow">BAYERN IN EUROPA</div><h2>Bayerische Identität. Europäische Standards.</h2><p>Das Kartenmotiv ist ein Zukunfts- und Designkonzept. Eine Fahrerlaubnis wird nach geltendem Recht von der zuständigen Behörde erteilt; EU-weite Anerkennung folgt den europäischen Regeln.</p><a href="https://europa.eu/youreurope/citizens/vehicles/driving-licence/get-driving-licence/index_en.htm" target="_blank" rel="noopener">EU-Informationen zum Führerschein ↗</a></div>
+  </section>
+
+  <section class="section help" id="hilfe"><div><div class="eyebrow">GUT ZU WISSEN</div><h2>Ein Service. Klare Zuständigkeiten.</h2><p>In Bayern bieten zahlreiche Fahrerlaubnisbehörden Online-Verfahren an. Welche Schritte digital möglich sind, hängt von deinem Wohnort und deinem Anliegen ab.</p></div><div class="help-card"><b>Offizielle Informationen</b><a href="https://www.bayernportal.de/dokumente/onlineservice/4444320268" target="_blank" rel="noopener">Führerschein-Anträge im BayernPortal ↗</a><a href="https://www.bayernportal.de/dokumente/leistung/9999720603" target="_blank" rel="noopener">Leistung und Zuständigkeit ↗</a><small>Externe Angebote werden von den jeweils zuständigen öffentlichen Stellen betrieben.</small></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#start"><span class="brand-icon">✿</span><span><b>SERVUS.APP</b><small>Bayern. Digital. Für Dich.</small></span></a><span>Ein unabhängiges Service-Konzept für Bayern.</span><span>© SERVUS.APP · Konzeptversion 1.0</span></footer>
+<div class="legal-bar">Wichtiger Hinweis: SERVUS.APP ist kein amtliches Portal und stellt keine Fahrerlaubnisse aus. Der Führerschein-Entwurf und PQS-Badge sind illustrative Zukunftsvisualisierungen, keine Echtheits- oder Sicherheitsmerkmale eines amtlichen Dokuments.</div>
+</body></html>
